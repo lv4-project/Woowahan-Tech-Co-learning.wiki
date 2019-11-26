@@ -8,3 +8,7 @@
 ### 식단표
 
 - [Lunch](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Lunch)
+
+### 공부한 자료들
+
+- [Vue js 가이드](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Vue-js-%EA%B0%80%EC%9D%B4%EB%93%9C)

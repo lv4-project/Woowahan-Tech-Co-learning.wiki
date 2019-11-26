@@ -1,0 +1,11 @@
+## 학습 참고 link
+- Vue.js 공식 레퍼런스 : https://kr.vuejs.org/v2/guide/index.html#
+- Vue.js 입문서 : 
+https://joshua1988.github.io/web-development/vuejs/vuejs-tutorial-for-beginner/#single-file-component
+
+## 학습 동영상
+https://www.youtube.com/watch?v=5LYrN_cAJoA&list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZNrYa
+
+## Coding convention
+아래의 style guide에서 적어도 A, B 항목은 모두 지키려고 노력한다. <br>
+https://kr.vuejs.org/v2/style-guide/index.html

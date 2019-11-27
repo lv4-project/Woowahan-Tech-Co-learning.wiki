@@ -2,6 +2,7 @@
 
 - [Coding Convention](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Coding-Convention)
 - [Git Convention](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Git-Convention)
+- [Issue Convention](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Issu-Convention
 - [Team Convention](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Team-Convention)
 - [Team Rules](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Team-Rules)
 

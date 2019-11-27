@@ -14,3 +14,5 @@
 - [Vue js guide](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Vue-js-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ### 회고록
+
+- [Scrum 회고록](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/scrum-%ED%9A%8C%EA%B3%A0%EB%A1%9D)

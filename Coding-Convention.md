@@ -119,6 +119,7 @@ class CommentServiceTest extends MockStorage {
     - 예시) 조건 + 결과
         - 4 이상일 경우 자동차 이동
         - 중복된 이름이 있을 경우 예외 발생
+    - test 메서드, class 앞에 접근제한자 없이 생성한다.
 
 - HTTP STATUS CODE
     - 성공 시 OK(200)만 사용

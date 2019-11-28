@@ -12,3 +12,6 @@ https://kr.vuejs.org/v2/style-guide/index.html
 
 ## Code Sample
 - TodoList: https://codesandbox.io/s/o29j95wx9
+
+## Vue.js devtools 
+https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd

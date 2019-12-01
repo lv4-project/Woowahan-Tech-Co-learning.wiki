@@ -13,4 +13,5 @@ https://www.youtube.com/watch?v=5LYrN_cAJoA&list=PL4cUxeGkcC9gQcYgjhBoeQH7wiAyZN
 https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd
 
 ## Vue.js PWA project 시작하기
-https://naturaily.com/blog/pwa-vue-cli-3
+참고 링크 1: https://naturaily.com/blog/pwa-vue-cli-3  
+참고 링크 2 : https://levelup.gitconnected.com/vue-pwa-example-298a8ea953c9

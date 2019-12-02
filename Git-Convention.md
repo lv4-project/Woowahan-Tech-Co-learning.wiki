@@ -13,3 +13,6 @@
     - chore: 기타
 
 - Commit message는 한글로 작성한다.
+
+- pr convention
+    - ex) feat: messsage (#issue) -> (#pr)

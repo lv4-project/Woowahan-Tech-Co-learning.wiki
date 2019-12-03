@@ -5,26 +5,33 @@ https://github.com/jenkinsci/docker/blob/master/README.md
 
 ```shell
 #Dockerfile - docker, docker-compose based on jenkins image
+## docker jenkins image 만들기
+vi Dockerfile
+
 FROM jenkins/jenkins:lts
 USER root
-RUN apt-get update && \
-apt-get -y install apt-transport-https \
-    ca-certificates \
-    curl \
-    gnupg2 \
-    software-properties-common && \
-curl -fsSL https://download.docker.com/linux/$(. /etc/os-release; echo "$ID")/gpg > /tmp/dkey; apt-key add /tmp/dkey && \
-add-apt-repository \
-    "deb [arch=amd64] https://download.docker.com/linux/$(. /etc/os-release; echo "$ID") \
-    $(lsb_release -cs) \
-    stable" && \
-apt-get update && \
-apt-get -y install docker-ce
-RUN apt-get install -y docker-ce
-RUN sudo curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-RUN sudo chmod +x /usr/local/bin/docker-compose
-RUN usermod -a -G docker jenkins
-USER jenkins
+RUN apt-get update
+RUN apt-get -y install curl
+RUN curl -sL https://deb.nodesource.com/setup_12.x | bash -
+RUN apt install nodejs
+RUN apt-get update
+FROM jenkins
+
+docker build -t [tag] .
+# 현재 폴더에 있는 DockerFile을 이름을 tag로 하는 image를 생성한다.
+```
+
+#### docker build 시 
+
+```
+debconf: delaying package configuration, since apt-utils is not installed
+```
+
+## docker 실행 방법
+
+```shell
+docker run -i -t --name [container name] [image name | id]
+docker run -p 8080:8080 -p 50000:50000 [docker image]
 ```
 
 출처: https://smjeon.dev/web/deploy-with-jenkins-4/

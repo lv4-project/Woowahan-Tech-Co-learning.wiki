@@ -5,5 +5,5 @@ https://kr.vuejs.org/v2/style-guide/index.html
 - data 는 funtion으로 만들고, return으로 새로운 객체들을 리턴해줄 것!
 - Component Naming 통일 (Study~~, User~~)
 - Component 분리
-- `use strict` 작성 여부
+- `use strict` 작성
 - 태그 속성 작성 시 vue 속성 작성 후 html 속성 작성

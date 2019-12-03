@@ -25,3 +25,8 @@
 
 ### 아이디어 노트
 - [Idea Note](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Idea-Note)
+
+### CI/CD 관련
+- [Docker & Jenkins](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Docker-&-Jenkins)
+
+

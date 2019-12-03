@@ -15,7 +15,7 @@
 
 - [Vue js guide](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Vue-js-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Vuetify](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Vuetify)
-
+- [Tips](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Tips)
 
 ### 회고록
 

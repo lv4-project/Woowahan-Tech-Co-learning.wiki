@@ -15,7 +15,7 @@ RUN apt-get -y install curl
 RUN curl -sL https://deb.nodesource.com/setup_12.x | bash -
 RUN apt install nodejs
 RUN apt-get update
-FROM jenkins
+USER jenkins
 
 docker build -t [tag] .
 # 현재 폴더에 있는 DockerFile을 이름을 tag로 하는 image를 생성한다.

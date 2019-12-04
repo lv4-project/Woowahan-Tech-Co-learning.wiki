@@ -132,7 +132,7 @@ class CommentServiceTest extends MockStorage {
         - 클래스 선언과 동일하게 순서를 지킬 것
     - Repository에서 custom 메서드의 이름에는 자료형을 사용하지 않기 ex) findUserByEmail (x) -> findByEmail (o)
     - Service Layer의 이름 : Repository의 메서드와 통일시킬 것
-    - Controller Layer의 이름 : https://www.slipp.net/questions/79를 준수할 것
+    - Controller Layer의 이름 : https://www.slipp.net/questions/79 를 준수할 것
 
 - 기타
     - 데미테르 법칙 준수

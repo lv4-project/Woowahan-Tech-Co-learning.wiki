@@ -143,3 +143,6 @@ class CommentServiceTest extends MockStorage {
 
 - package 관리
     - domain 별로
+
+- 인수 테스트 작성 시
+    - Controller에 RequestMapping Url과 동일하게 상수로 작성한다.

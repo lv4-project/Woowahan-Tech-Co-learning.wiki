@@ -146,3 +146,6 @@ class CommentServiceTest extends MockStorage {
 
 - 인수 테스트 작성 시
     - Controller에 RequestMapping Url과 동일하게 상수로 작성한다.
+    - 상수명은 URL의 순서로 작성한다.
+    - 마지막에 /는 작성하지 않는다.
+        - ex) API_USERS = "/api/users"

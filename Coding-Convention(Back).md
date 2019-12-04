@@ -149,3 +149,15 @@ class CommentServiceTest extends MockStorage {
     - 상수명은 URL의 순서로 작성한다.
     - 마지막에 /는 작성하지 않는다.
         - ex) API_USERS = "/api/users"
+
+- 같은 클래스의 다른 인스턴스의 field 접근 시, 해당 field를 직접 접근
+```java
+public class User {
+    private String name;
+    // ...
+
+    public boolean equalsName(User user) {
+        return this.name.equals(user.name);
+    }
+}
+```

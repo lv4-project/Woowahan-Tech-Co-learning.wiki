@@ -35,3 +35,9 @@ docker run -p 8080:8080 -p 50000:50000 [docker image]
 ```
 
 출처: https://smjeon.dev/web/deploy-with-jenkins-4/
+
+## docker mount (host에서 docker 내부 디렉토리 공유하기)
+docker run -p [$HOST_PORT_NUM:$CONTAINER_PORT_NUM] -v [host_dir_path:container_dir_path] [image_id or image_name]  
+
+**host_dir_path는 반드시 절대 경로로 해야 합니다!! 상대 경로로 넣으면 실행이 안 되거나, 실행 되더라도 permission 문제가 생길 수 있음**   
+ex) docker run -p 8000:8080 -v /home/ubuntu/docker-mount:/var/jenkins_home/workspace jenkins/image  

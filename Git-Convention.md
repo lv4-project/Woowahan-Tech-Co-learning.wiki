@@ -2,7 +2,7 @@
     - master 완성된 버전을 유지한다.
     - develop은 배포와 관련된 테스트 진행한다.
     - feat/기능
-    - 각 branch는 지우지 않는다.
+    - squash and merge 하고 난 이후 각 branch는 데모가 끝나고 나서 지운다.
 
 - Commit Convention
     - feat: 기능 추가 및 수정

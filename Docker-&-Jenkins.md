@@ -2,15 +2,27 @@
 
 ### Docker 설치
 
-    ...
+- Docker 효능~
+
+```bash
+...
+```
 
 ### Docker Image Pull
+
+- Git의 pull 기능과 유사
+- Container의 기반이 되는 image를 가져옴
+
 ```bash
 docker pull [ID]/[IMAGE_NAME]:[TAG]
 # ex) docker pull jenkins/jenkins:lts
 # tag는 생략 가능 (생략 시 latest version으로 pull)
 ```
+
 ### Docker Image Build
+
+- 가져온 image를 기반으로 container 생성
+- 새로운 EC2에서 시작할 경우, 아래와 같이 vi로 `Dockerfile`을 작성하고 `nodejs`를 설치
 
 ```shell
 #Dockerfile - docker, docker-compose based on jenkins image
@@ -34,6 +46,10 @@ docker build -t [tag] .
 https://github.com/jenkinsci/docker/blob/master/README.md
 
 ### Docker Image push
+
+- Docker push 기능 역시 git의 push 기능과 유사
+- 작업한 container의 상태를 commit&push를 통해 저장
+
 ```bash
 # 원하는 이미지를 통해 container를 만들어 사용중인 상황...
   

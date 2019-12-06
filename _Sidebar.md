@@ -30,7 +30,7 @@
 - [Idea Note](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Idea-Note)
 
 ### CI/CD 관련
-- [Docker & Jenkins & PM2](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Docker-&-Jenkins)
+- [Docker & Jenkins & PM2](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Docker-&-Jenkins-&-PM2)
 - [Vue.js + Spring](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Vue.js---Spring)
 
 ### 테스트 관련

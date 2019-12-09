@@ -79,6 +79,9 @@ docker run -p [$HOST_PORT_NUM:$CONTAINER_PORT_NUM] -v [host_dir_path:container_d
 
 - 위에서 만든 `image`를 사용하기 때문에, `image repository`를 이미지 빌드 시 설정한 이름으로 사용해야 함
 
+
+---
+
 # PM2
 
 - PM2는 특정한 경로에 변경을 감지하여, 원하는 동작을 수행
@@ -124,3 +127,51 @@ sudo npm install pm2 --global
   pm2 stop [PM2_NAME]
   pm2 delete [PM2_NAME]
 ```
+
+---
+
+# Jenkins
+
+### 1. EC2 login
+
+### 2. Install docker
+
+### 3. Run image
+```docker
+  docker run -p 8000:8080 -v [HOST_DIRECTORY]:[CONTAINER_DIREcTORY] masloz/jenkins-npm
+```
+- 아래와 같은 문구와 함께 나오는 `password`를 복사
+```
+*************************************************************
+*************************************************************
+
+Jenkins initial setup is required. An admin user has been created and a password generated.
+Please use the following password to proceed to installation:
+
+43acaaaab07f4e809728d353feaf412f
+
+This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
+
+*************************************************************
+*************************************************************
+```
+
+### 4. Install Jenkins
+- EC2주소의 8000 port로 접속 (ex. 13.125.247.36:8000)
+- 위에서 복사한 `password`를 입력 후, plugin 설치 및 정보 기입
+
+
+🐳 Jenkins 계정 생성을 skip했는데, ID, password를 요구한다?
+- 미리 설정된 ID : admin / password : 위에서 발급받은 `password`
+
+### 5. New Project
+- 지금 당장 기억은 안나지만 아마 New Item 클릭 후, 프로젝트 정보 입력
+- `Source Code Management` - `Git` 항목에 `Repositories`, `branches to build` 입력
+- 하단에 있는 `Build` 항목에서 `Execute shell` 클릭 후, 원하는 script 작성
+```bash
+  # ex) Tecolearning proj.은 최상단에 deploy.sh로 script를 관리하므로, 실행만 시켜주면 된다.
+  sh deploy.sh
+```
+
+### 6. Etc (Slack 연동 등)
+

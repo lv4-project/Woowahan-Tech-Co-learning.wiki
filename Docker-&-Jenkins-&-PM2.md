@@ -173,5 +173,8 @@ This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
   sh deploy.sh
 ```
 
-### 6. Etc (Slack 연동 등)
-
+### 6. Slack 연동
+- `Slack Notification` plugin 설치
+- Slack에서 App 권한 받기
+- 위 권한을 기반으로 Credential 추가
+- `Jenkins 관리` -> `시스템 설정` -> `Slack`에 항목 기입 (workspace, credential 등)

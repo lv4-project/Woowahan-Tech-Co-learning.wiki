@@ -161,7 +161,7 @@ This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
 - 위에서 복사한 `password`를 입력 후, plugin 설치 및 정보 기입
 
 
-🐳 Jenkins 계정 생성을 skip했는데, ID, password를 요구한다?
+🐳's TIP) Jenkins 계정 생성을 skip했는데, ID, password를 요구한다?
 - 미리 설정된 ID : admin / password : 위에서 발급받은 `password`
 
 ### 5. New Project

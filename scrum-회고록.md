@@ -75,3 +75,10 @@ web/advice, web/config
 - 무민 : 로그 AOP 만드는데 무엇을 로깅할 것인가에 대해 고민을 안 해봤던 것 같다. 오늘 AOP 진행하고, 일찍 끝나면 logentree 공부할 예정.
 - 미르 : 주말에 열심히 발표 준비함. 오늘 PWA 조금 더 보고, 발표 준비 할 예정.
 - 유니 : JWT Token 만드는거랑, valid 하는거 등등 찾아봄. Study 도메인에서는 LoginInfoDto를 사용하면 될 듯. OAuth 공부할 예정.
+
+#### 2019.12.11
+- 러너덕 : 어제 study 도메인 고래와 함께 페어 했음. 오늘 CRU까지 끝내는게 목표.
+- 고래 : 어제 러너덕과 함께 study 도메인 페어 했음. 무민이 pr 날려주신 것 확인함. 오늘 study 도메인 마무리할 예정.
+- 무민 : 어제 로그 AOP로 적당히 완료함. logentree 사용하기 어려워서 일단은 보류. 로그 제쳐두고 일단 spring restdocs 하는중!
+- 유니 : JWT를 생각한 대로 구현하기는 했음. JWT 정보로 로그인 된 유저를 controller에서 사용할 수 있도록 arguementResolver 해볼 생각. OAuth로 github 로그인도 해볼 생각!
+- 미르 : 어제 발표 준비함. 오늘 PWA 공부할 예정.

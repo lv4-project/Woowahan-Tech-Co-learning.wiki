@@ -161,3 +161,5 @@ public class User {
     }
 }
 ```
+
+- foreignkey 컨벤션 : fk_myTable_referenceTable

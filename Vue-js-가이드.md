@@ -15,3 +15,7 @@ https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanh
 ## Vue.js PWA project 시작하기
 참고 링크 1: https://naturaily.com/blog/pwa-vue-cli-3  
 참고 링크 2 : https://levelup.gitconnected.com/vue-pwa-example-298a8ea953c9
+
+## Vuejs + vue-router + vuex를 이용한 SPA 인증 구현 예제
+참고 링크 1: https://jeonghwan-kim.github.io/2018/03/26/vue-authentication.html
+참고 링크 2: https://lovemewithoutall.github.io/it/vue-login-demo/

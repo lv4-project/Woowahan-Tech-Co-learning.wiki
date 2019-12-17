@@ -42,4 +42,4 @@
 
 ### 기능 관련
 
-[PWA](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/PWA)
+- [PWA](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/PWA)

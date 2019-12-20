@@ -180,7 +180,7 @@ web/advice, web/config
   - 이미지, 배경화면, 로고 등 PWA 관련 ui
 
 - 백
-  - RestDocs 문서 자동화
+  - RestDocs 문서 자동화( 패키지 컨벤션도 확인하기 )
   - Intercepter, 토큰, 로그인 관련 이슈. QA 테스트 하면서 버그를 잡아야 한다.
   - 로그아웃
   - 스터디 폭파하기

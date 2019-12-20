@@ -171,7 +171,6 @@ web/advice, web/config
   - 문서화 (JWT, 무중단 배포, OAuth, Map, Spring + Vue)
   - 무중단 배포를 위한 Sticky Session
   - 소나큐브 추가
-  - 소나큐브 추가
   - 운영 할 수 있는 version 1 찍자
 
 - 프론트

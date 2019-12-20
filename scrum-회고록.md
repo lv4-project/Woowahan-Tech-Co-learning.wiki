@@ -172,6 +172,7 @@ web/advice, web/config
   - 무중단 배포를 위한 Sticky Session
   - 소나큐브 추가
   - 운영 할 수 있는 version 1 찍자
+  - JWT, OAuth 관련 보안 이슈 해결
 
 - 프론트
   - 프론트 ui

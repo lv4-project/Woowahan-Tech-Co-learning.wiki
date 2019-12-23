@@ -31,7 +31,7 @@
 
 ### CI/CD 관련
 - [Docker & Jenkins & PM2](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Docker-&-Jenkins-&-PM2)
-- [Vue.js + Spring](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Vue.js---Spring)
+- [Vue.js + Spring](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/Vue.js%EC%99%80-Spring-%EC%97%B0%EB%8F%99)
 
 ### 테스트 관련
 - [DbUnit](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/DbUnit-%EC%A0%81%EC%9A%A9%EA%B8%B0)

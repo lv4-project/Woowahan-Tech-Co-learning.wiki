@@ -43,3 +43,6 @@
 ### 기능 관련
 
 - [PWA](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/PWA)
+
+### 용어사전
+- [도메인 용어사전](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)

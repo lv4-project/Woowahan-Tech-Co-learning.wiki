@@ -44,6 +44,8 @@
 ### 기능 관련
 
 - [PWA](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/PWA)
+- [JWT](https://younicode.tistory.com/entry/Json-Web-Token)
+- [DBUnit](https://younicode.tistory.com/entry/Spring-boot%EC%97%90%EC%84%9C-DBUnit-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 ### 용어사전
 - [도메인 용어사전](https://github.com/lv4-project/Woowahan-Tech-Co-learning/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
